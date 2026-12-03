@@ -5,6 +5,7 @@ sessions from a terminal, a browser page or Telegram.
 
 ```sh
 brew tap AbwlfazlMousavi/clb
+brew trust --formula abwlfazlmousavi/clb/clb   # Homebrew 7 and later ask for this once
 brew install clb
 ```
 
