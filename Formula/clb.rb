@@ -1,8 +1,8 @@
 class Clb < Formula
   desc "Run and control Claude Code CLI sessions from a terminal, browser or Telegram"
   homepage "https://github.com/AbwlfazlMousavi/clb"
-  url "https://github.com/AbwlfazlMousavi/clb/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "657d4978c66da951dd4b47eb714d5ee645ab5abbc5d00fdfca4619e7a3b4257d"
+  url "https://github.com/AbwlfazlMousavi/clb/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "f58c5048b944b4df6e65037b5217d39a0abe855a48926ada87873f2fef88d222"
   head "https://github.com/AbwlfazlMousavi/clb.git", branch: "main"
 
   depends_on "rust" => :build
