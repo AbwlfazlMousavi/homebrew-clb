@@ -1,6 +1,6 @@
 # homebrew-clb
 
-Homebrew tap for [clb](https://github.com/AbwlfazlMousavi/clb): run and control Claude Code CLI
+Homebrew tap for [clb](https://github.com/AbwlfazlMousavi/clb): run and control Claude Code and Codex CLI
 sessions from a terminal, a browser page or Telegram.
 
 ```sh
